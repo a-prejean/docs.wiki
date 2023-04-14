@@ -1,1 +1,3 @@
-# [Animation](https://github.com/a-prejean/docs/wiki/Animation)
+# Categories
+
+## [Animation](https://github.com/a-prejean/docs/wiki/Animation)
