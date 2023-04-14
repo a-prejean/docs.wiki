@@ -1,5 +1,5 @@
-# [Maya](https://github.com/a-prejean/docs/wiki/Software/Maya)
+# [Maya](https://github.com/a-prejean/docs/wiki/Maya)
 
-# [Unreal Engine 4](https://github.com/a-prejean/docs/wiki/Software/UnrealEngine)
+# [Unreal Engine 4](https://github.com/a-prejean/docs/wiki/UnrealEngine)
 
 # [Unity](https://github.com/a-prejean/docs/wiki/Unity)
