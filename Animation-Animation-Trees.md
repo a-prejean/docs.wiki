@@ -1,5 +1,3 @@
-[TOC]
-
 # Idle
 ## Examples:
 * *Standing*
