@@ -17,7 +17,7 @@
 ## Software
 
 ### [Maya](https://github.com/a-prejean/docs/wiki/Maya)
-### [Unreal Engine](https://github.com/a-prejean/docs/wiki/Unreal-Engine)
+### [Unreal Engine](https://github.com/a-prejean/docs/wiki/UnrealEngine)
 ### [Unity](https://github.com/a-prejean/docs/wiki/Unity)
 
 ---
