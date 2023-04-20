@@ -21,11 +21,3 @@
 ### [Unity](https://github.com/a-prejean/docs/wiki/Unity)
 
 ---
-
-## Links to work / portfolios
-
-### [ArtStation](https://adamp.artstation.com/)
-### [Behance](https://www.behance.net/adamprejean)
-### [Sketchfab](https://sketchfab.com/adamprejean)
-
----
