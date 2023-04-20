@@ -12,12 +12,3 @@
 
 ### [Rendering](https://github.com/a-prejean/docs/wiki/Rendering)
 
----
-
-## Software
-
-### [Maya](https://github.com/a-prejean/docs/wiki/Maya)
-### [Unreal Engine](https://github.com/a-prejean/docs/wiki/UnrealEngine)
-### [Unity](https://github.com/a-prejean/docs/wiki/Unity)
-
----
