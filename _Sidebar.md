@@ -1,4 +1,8 @@
-[:house: Home](https://github.com/a-prejean/docs/wiki)
+### [Home](https://github.com/a-prejean/docs/wiki)
+
+#### [Home](https://github.com/a-prejean/docs/wiki)
+
+[Home](https://github.com/a-prejean/docs/wiki)
 
 ---
 
